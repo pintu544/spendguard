@@ -1,4 +1,4 @@
-# SpendGuard spike — runbook for Pintu's machine
+# SpendGuard spike — runbook for the maintainer's machine
 
 **Why this runs on your machine:** the Muse VM's network black-holes
 outbound POSTs (NEAR RPC writes and even the faucet API hang there — full

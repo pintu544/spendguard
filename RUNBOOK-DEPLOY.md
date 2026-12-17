@@ -1,4 +1,4 @@
-# SpendGuard — deploy + live demo runbook (for Pintu's machine)
+# SpendGuard — deploy + live demo runbook (for the maintainer's machine)
 
 **Why this runs on your machine:** chain writes (deploy, funding, key creation, the live S1 payment) are POSTs to NEAR RPC, and the Muse VM's network black-holes those. Your machine's network is fine — the Gate 1 spike already proved it (faucet funding, wrap, scoped-key creation all landed from here). This runbook is the build-day-1 step B0/B5: deploy the guard contract, wire the scoped key, run S1–S3 live.
 
